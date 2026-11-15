@@ -48,8 +48,7 @@
 ---
 
 ##  Команда
-*   [Ваше имя/ник] — Backend / Architecture / DevOps
-*   [Имя напарника] — AI / Python Backend
-*   [Имя напарника] — Frontend Developer
+*   Грязнов Александр — AI / Python Backend
+*   Борисов Арсений — Frontend Developer
 
 ---
